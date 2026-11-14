@@ -3,142 +3,213 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>رزومه مهدی محمدی</title>
+    <title>رزومه مهدی محمدی | برنامه‌نویس بک‌اند .NET</title>
     <meta
       name="description"
       content="رزومه مهدی محمدی، برنامه‌نویس بک‌اند با تخصص در ASP.NET Core و توسعه RESTful APIs"
     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-      crossorigin="anonymous"
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <header>
-      <nav class="container">
-        <button
-          class="navbar-toggler"
-          type="button"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon">☰</span>
-        </button>
-        <ul class="nav-menu">
-          <li><a href="#hero">خانه</a></li>
-          <li><a href="#about">درباره من</a></li>
-          <li><a href="#skills">مهارت ها</a></li>
-          <li><a href="#experience">سوابق کاری</a></li>
-          <li><a href="#education">سوابق تحصیلی</a></li>
-          <li><a href="#personal-info">اطلاعات شخصی</a></li>
-          <li><a href="#contact">ارتباط با من</a></li>
-        </ul>
-      </nav>
-    </header>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="avatar-wrap">
+          <img src="images/mahdi.jpg" alt="مهدی محمدی" class="sidebar-avatar" />
+        </div>
+        <div class="sidebar-name">مهدی محمدی</div>
+        <div class="sidebar-title">برنامه‌نویس بک‌اند</div>
+      </div>
 
-    <main>
+      <nav class="sidebar-nav">
+        <a href="#hero" class="nav-link-item active">
+          <span class="nav-indicator"></span>
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span class="nav-text">خانه</span>
+        </a>
+        <a href="#about" class="nav-link-item">
+          <span class="nav-indicator"></span>
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+          <span class="nav-text">درباره من</span>
+        </a>
+        <a href="#skills" class="nav-link-item">
+          <span class="nav-indicator"></span>
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <span class="nav-text">مهارت‌ها</span>
+        </a>
+        <a href="#experience" class="nav-link-item">
+          <span class="nav-indicator"></span>
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          <span class="nav-text">سوابق کاری</span>
+        </a>
+        <a href="#education" class="nav-link-item">
+          <span class="nav-indicator"></span>
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5v6"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          <span class="nav-text">سوابق تحصیلی</span>
+        </a>
+        <a href="#personal-info" class="nav-link-item">
+          <span class="nav-indicator"></span>
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h2"/><path d="M15 12h2"/><path d="M7 16c.83-1.5 2.5-2 4-2s3.17.5 4 2"/></svg>
+          <span class="nav-text">اطلاعات شخصی</span>
+        </a>
+        <a href="#contact" class="nav-link-item">
+          <span class="nav-indicator"></span>
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="nav-text">ارتباط با من</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="mailto:mahdimohammadicv@gmail.com" class="social-dot" aria-label="ایمیل" title="ایمیل">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+        <a href="https://wa.me/+989220801775" class="social-dot" aria-label="واتس‌اپ" title="واتس‌اپ">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.9 3.91A10 10 0 1 0 20 6l-1.59-.52"/><path d="M5 13c0-2.5 2-4.5 4-4.5.5 0 .9.4 1 .9l.3 1.5c.05.3-.05.6-.3.8l-.9.8a.5.5 0 0 0-.1.6c.5 1 1.4 1.9 2.4 2.4a.5.5 0 0 0 .6-.1l.8-.9c.2-.2.5-.35.8-.3l1.5.3c.5.1.9.5.9 1 0 2-2 4-4.5 4A9.5 9.5 0 0 1 5 13Z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/mahdi-mohammadi" class="social-dot" aria-label="لینکدین" title="لینکدین">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://github.com/mahdimohammadi2004" class="social-dot" aria-label="گیت‌هاب" title="گیت‌هاب">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Mobile hamburger -->
+    <button class="menu-toggle" id="menuToggle" aria-label="باز و بسته کردن منو">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="backdrop" id="backdrop"></div>
+
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <main class="content">
       <!-- Hero Section -->
       <section id="hero" class="hero">
-        <div class="container">
-          <h1>مهدی محمدی</h1>
-          <p>برنامه‌نویس بک‌اند | متخصص ASP.NET Core و RESTful APIs</p>
-          <a href="#contact" class="cta-btn">تماس با من</a>
+        <div class="hero-bg-grid"></div>
+        <div class="hero-inner">
+          <p class="hero-greet reveal">سلام، من</p>
+          <h1 class="hero-name reveal">مهدی محمدی<span class="accent-dot">.</span></h1>
+          <p class="hero-role reveal">
+            برنامه‌نویس بک‌اند
+            <span class="role-sep">|</span>
+            متخصص <span class="typed-wrap"><span id="typed"></span><span class="caret">|</span></span>
+          </p>
+          <p class="hero-desc reveal">
+            طراحی و توسعه سامانه‌های نرم‌افزاری مقیاس‌پذیر و پایدار با اکوسیستم
+            <strong>.NET</strong>
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#contact" class="btn-primary-mag">تماس با من</a>
+            <a href="#experience" class="btn-ghost-mag">مشاهده سوابق کاری</a>
+          </div>
+          <a href="#about" class="scroll-hint" aria-label="اسکرول به پایین">
+            <span class="mouse"><span class="wheel"></span></span>
+          </a>
         </div>
       </section>
 
       <!-- About Section -->
-      <section id="about" class="section fade-in">
-        <div class="container">
+      <section id="about" class="section">
+        <div class="section-head reveal">
+          <span class="section-num">۰۱</span>
           <h2>درباره من</h2>
-          <div class="about-content">
-            <img src="images/mahdi.jpg" alt="مهدی محمدی" class="about-img" />
-            <p>
-              برنامه‌نویس بک‌اند با بیش از سه سال تجربه حرفه‌ای در طراحی و
-              توسعه سامانه‌های نرم‌افزار مبتنی بر <strong>.NET</strong>؛ متخصص
-              در معماری و پیاده‌سازی <strong>RESTful API</strong>های مقیاس‌پذیر
-              با <strong>ASP.NET Core</strong> و به‌کارگیری الگوهای معماری
-              <strong>Clean Architecture</strong> و اصول <strong>SOLID</strong>.
-              تسلط بر <strong>SQL Server</strong>، <strong>MongoDB</strong> و
-              ابزارهای <strong>Logging</strong> به من امکان داده است سیستم‌های
-              بهینه، پایدار و قابل‌نگهداری طراحی کنم. در کنار توانمندی‌های
-              بک‌اند، در توسعه رابط‌های کاربری مدرن و واکنش‌گرا با
+          <span class="head-line"></span>
+        </div>
+        <div class="about-content">
+          <div class="about-photo reveal">
+            <img src="images/mahdi.jpg" alt="مهدی محمدی" />
+            <div class="photo-frame"></div>
+          </div>
+          <div class="about-text">
+            <p class="reveal">
+              تمرکز حرفه‌ای بر <strong>مهندسی نرم‌افزار</strong>، طراحی معماری و
+              توسعه راهکارهای نرم‌افزاری مبتنی بر اکوسیستم
+              <strong>.NET</strong>، با بیش از سه سال تجربه عملی در توسعه و
+              پیاده‌سازی سامانه‌های نرم‌افزاری. برخورداری از دانش تخصصی در طراحی و
+              توسعه <strong>RESTful API</strong>های مقیاس‌پذیر با
+              <strong>ASP.NET Core</strong>، پیاده‌سازی معماری‌های ساختاریافته
+              مبتنی بر <strong>Clean Architecture</strong> و رعایت اصول بنیادین
+              مهندسی نرم‌افزار از جمله <strong>SOLID</strong> و
+              <strong>Clean Code</strong>.
+            </p>
+            <p class="reveal">
+              تجربه کار با پایگاه‌های داده رابطه‌ای و غیررابطه‌ای، به‌ویژه
+              <strong>SQL Server</strong> و <strong>MongoDB</strong>، در کنار
+              پیاده‌سازی سازوکارهای ثبت و مدیریت رویدادها
+              (<strong>Logging</strong>) و بهینه‌سازی عملکرد سامانه‌ها. همچنین
+              آشنایی عملی با توسعه رابط‌های کاربری مبتنی بر
               <strong>HTML</strong>، <strong>CSS</strong>،
-              <strong>JavaScript</strong> و <strong>Bootstrap</strong> نیز
-              تجربه عملی دارم. به نوشتن کد تمیز، یادگیری مستمر فناوری‌های نوین و
-              کار تیمی متعهدم و هدفم ایجاد ارزش پایدار برای کسب‌وکارها از طریق
-              راه‌حل‌های فنی باکیفیت است.
+              <strong>JavaScript</strong>، <strong>jQuery</strong> و
+              <strong>Bootstrap</strong>، با درک مناسب از تعامل میان لایه‌های
+              مختلف نرم‌افزار.
+            </p>
+            <p class="reveal">
+              رویکرد حرفه‌ای مبتنی بر طراحی راهکارهای اصولی، توسعه‌پذیر و
+              قابل‌نگهداری، تحلیل مسائل فنی و انتخاب راهکارهای متناسب با
+              الزامات پروژه، همراه با پایبندی به استانداردهای توسعه نرم‌افزار،
+              ارتقای مستمر دانش فنی و همکاری مؤثر در فرآیندهای توسعه تیمی.
             </p>
           </div>
         </div>
       </section>
 
       <!-- Skills Section -->
-      <section id="skills" class="section fade-in">
-        <div class="container">
+      <section id="skills" class="section">
+        <div class="section-head reveal">
+          <span class="section-num">۰۲</span>
           <h2>مهارت‌های حرفه‌ای</h2>
-          <div class="skills-list">
-            <span class="skill-tag">C#</span>
-            <span class="skill-tag">OOP</span>
-            <span class="skill-tag">SOLID</span>
-            <span class="skill-tag">ASP.NET Core</span>
-            <span class="skill-tag">ASP.NET Web API</span>
-            <span class="skill-tag">ASP.NET MVC</span>
-            <span class="skill-tag">Razor Page</span>
-            <span class="skill-tag">EF Core</span>
-            <span class="skill-tag">SQL Server</span>
-            <span class="skill-tag">T-SQL</span>
-            <span class="skill-tag">MongoDB</span>
-            <span class="skill-tag">Design Pattern</span>
-            <span class="skill-tag">Logging</span>
-            <span class="skill-tag">Clean Architecture</span>
-            <span class="skill-tag">Docker</span>
-            <span class="skill-tag">SignalR</span>
-            <span class="skill-tag">Git</span>
-            <span class="skill-tag">GitHub</span>
-            <span class="skill-tag">JavaScript</span>
-            <span class="skill-tag">jQuery</span>
-            <span class="skill-tag">HTML</span>
-            <span class="skill-tag">CSS</span>
-            <span class="skill-tag">Bootstrap</span>
-            <span class="skill-tag">SASS</span>
-          </div>
+          <span class="head-line"></span>
+        </div>
+        <div class="skills-list">
+          <span class="skill-tag">C#</span>
+          <span class="skill-tag">OOP</span>
+          <span class="skill-tag">SOLID</span>
+          <span class="skill-tag">ASP.NET Core</span>
+          <span class="skill-tag">ASP.NET Web API</span>
+          <span class="skill-tag">ASP.NET MVC</span>
+          <span class="skill-tag">Razor Page</span>
+          <span class="skill-tag">EF Core</span>
+          <span class="skill-tag">SQL Server</span>
+          <span class="skill-tag">T-SQL</span>
+          <span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">Design Pattern</span>
+          <span class="skill-tag">Logging</span>
+          <span class="skill-tag">Clean Architecture</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">SignalR</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">GitHub</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">jQuery</span>
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">Bootstrap</span>
+          <span class="skill-tag">SASS</span>
         </div>
       </section>
 
       <!-- Experience Section -->
-      <section id="experience" class="section fade-in">
-        <div class="container">
+      <section id="experience" class="section">
+        <div class="section-head reveal">
+          <span class="section-num">۰۳</span>
           <h2>تجربه‌های کاری</h2>
-          <div class="experience-grid">
+          <span class="head-line"></span>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
             <div class="experience-card">
-              <h3>برنامه‌نویس بک‌اند (ASP.NET)</h3>
-              <p class="company">سامانه مالی ایران تراکنش | آبان ۱۴۰۲ - مهر ۱۴۰۳</p>
-              <p>
-                طراحی، توسعه و نگهداری سرویس‌ها و APIهای RESTful مبتنی بر
-                ASP.NET Core در سامانه‌های مالی؛ مشارکت در پیاده‌سازی معماری
-                لایه‌ای و اصول SOLID، بهینه‌سازی عملکرد سیستم‌ها و کوئری‌ها،
-                عیب‌یابی و رفع مشکلات نرم‌افزاری در همکاری نزدیک با تیم فنی.
-              </p>
-            </div>
-            <div class="experience-card">
-              <h3>برنامه‌نویس فول‌استک (ASP.NET & JS)</h3>
-              <p class="company">کسب ران | مهر ۱۴۰۳ - آذر ۱۴۰۴</p>
-              <p>
-                طراحی و توسعه اپلیکیشن‌های تحت وب با ASP.NET Core در سمت
-                سرور و ایجاد رابط‌های کاربری مدرن و واکنش‌گرا با HTML، CSS و
-                JavaScript؛ مشارکت در تحلیل نیازمندی‌ها، پیاده‌سازی امکانات
-                جدید، یکپارچه‌سازی APIها و بهبود مستمر کیفیت و عملکرد نرم‌افزار.
-              </p>
-            </div>
-            <div class="experience-card">
-              <h3>برنامه‌نویس فول‌استک و مدیر دیتابیس</h3>
-              <p class="company">حسابدای طلا و جواهر زرگر</p>
+              <div class="exp-meta">
+                <h3>برنامه‌نویس فول‌استک و مدیر دیتابیس</h3>
+                <span class="badge-date">آذر ۱۴۰۴ - اکنون</span>
+              </div>
+              <p class="company">حسابداری طلا و جواهر زرگر</p>
               <p>
                 طراحی، پیاده‌سازی و مدیریت پایگاه‌داده شامل نوشتن کوئری‌های
                 بهینه با T-SQL، ایندکس‌گذاری و ارتقای عملکرد دیتابیس؛ طراحی و
@@ -146,79 +217,134 @@
                 با نیازمندی‌های فرآیندهای حسابداری و صنف طلا و جواهر.
               </p>
             </div>
-          </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="experience-card">
+              <div class="exp-meta">
+                <h3>برنامه‌نویس فول‌استک (ASP.NET &amp; JS)</h3>
+                <span class="badge-date">مهر ۱۴۰۳ - آذر ۱۴۰۴</span>
+              </div>
+              <p class="company">کسب ران</p>
+              <p>
+                طراحی و توسعه اپلیکیشن‌های تحت وب با ASP.NET Core در سمت
+                سرور و ایجاد رابط‌های کاربری مدرن و واکنش‌گرا با HTML، CSS و
+                JavaScript؛ مشارکت در تحلیل نیازمندی‌ها، پیاده‌سازی امکانات
+                جدید، یکپارچه‌سازی APIها و بهبود مستمر کیفیت و عملکرد نرم‌افزار.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="experience-card">
+              <div class="exp-meta">
+                <h3>برنامه‌نویس بک‌اند (ASP.NET)</h3>
+                <span class="badge-date">آبان ۱۴۰۲ - مهر ۱۴۰۳</span>
+              </div>
+              <p class="company">سامانه مالی ایران تراکنش</p>
+              <p>
+                طراحی، توسعه و نگهداری سرویس‌ها و APIهای RESTful مبتنی بر
+                ASP.NET Core در سامانه‌های مالی؛ مشارکت در پیاده‌سازی معماری
+                لایه‌ای و اصول SOLID، بهینه‌سازی عملکرد سیستم‌ها و کوئری‌ها،
+                عیب‌یابی و رفع مشکلات نرم‌افزاری در همکاری نزدیک با تیم فنی.
+              </p>
+            </div>
+          </article>
         </div>
       </section>
 
       <!-- Education Section -->
-      <section id="education" class="section fade-in">
-        <div class="container">
+      <section id="education" class="section">
+        <div class="section-head reveal">
+          <span class="section-num">۰۴</span>
           <h2>سوابق تحصیلی</h2>
-          <div class="education-card">
+          <span class="head-line"></span>
+        </div>
+        <div class="education-card reveal">
+          <div class="edu-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5v6"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div class="edu-body">
             <h3>کارشناسی مهندسی کامپیوتر</h3>
             <p class="university">دانشگاه صنعتی سجاد | ۱۴۰۳ - در حال تحصیل</p>
-            <p>تمرکز بر برنامه‌نویسی و توسعه سیستم‌های نرم‌افزاری.</p>
           </div>
         </div>
       </section>
 
       <!-- Personal Info Section -->
-      <section id="personal-info" class="section fade-in">
-        <div class="container">
+      <section id="personal-info" class="section">
+        <div class="section-head reveal">
+          <span class="section-num">۰۵</span>
           <h2>اطلاعات شخصی</h2>
-          <div class="personal-info-content">
-            <p><strong>سال تولد:</strong> 1384</p>
-            <p><strong>آدرس:</strong> خراسان رضوی، بلوار طبرسی</p>
-            <p><strong>زبان‌ها:</strong> انگلیسی (متوسط)</p>
+          <span class="head-line"></span>
+        </div>
+        <div class="personal-info-content">
+          <div class="info-card reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+            <div><span class="info-label">سال تولد</span><strong>۱۳۸۴</strong></div>
+          </div>
+          <div class="info-card reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><span class="info-label">آدرس</span><strong>خراسان رضوی، بلوار طبرسی</strong></div>
+          </div>
+          <div class="info-card reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+            <div><span class="info-label">زبان‌ها</span><strong>فارسی (مادرى) — انگلیسی (متوسط)</strong></div>
           </div>
         </div>
       </section>
 
       <!-- Contact Section -->
-      <section id="contact" class="section contact-section fade-in">
-        <div class="container">
+      <section id="contact" class="section">
+        <div class="section-head reveal">
+          <span class="section-num">۰۶</span>
           <h2>اطلاعات تماس</h2>
+          <span class="head-line"></span>
+        </div>
+        <div class="contact-wrap">
+          <p class="contact-lead reveal">
+            برای همکاری یا هرگونه پرسش، از طریق راه‌های زیر با من در ارتباط باشید.
+          </p>
           <div class="contact-info">
-            <p><strong>تلفن:</strong> 09220801775</p>
-            <p>
-              <strong>ایمیل:</strong>
-              <a href="mailto:mahdimohammadicv@gmail.com"
-                >mahdimohammadicv@gmail.com</a
-              >
-            </p>
-          </div>
-          <div class="contact-links">
-            <a href="mailto:mahdimohammadicv@gmail.com" aria-label="ایمیل" title="ایمیل">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <a class="contact-card reveal" href="tel:09220801775">
+              <span class="cc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span class="cc-body"><span class="cc-label">تلفن همراه</span><span class="cc-value" dir="ltr">0922 080 1775</span></span>
             </a>
-            <a href="https://wa.me/+989220801775" aria-label="واتس‌اپ" title="واتس‌اپ">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.9 3.91A10 10 0 1 0 20 6l-1.59-.52"/><path d="M5 13c0-2.5 2-4.5 4-4.5.5 0 .9.4 1 .9l.3 1.5c.05.3-.05.6-.3.8l-.9.8a.5.5 0 0 0-.1.6c.5 1 1.4 1.9 2.4 2.4a.5.5 0 0 0 .6-.1l.8-.9c.2-.2.5-.35.8-.3l1.5.3c.5.1.9.5.9 1 0 2-2 4-4.5 4A9.5 9.5 0 0 1 5 13Z"/></svg>
+            <a class="contact-card reveal" href="mailto:mahdimohammadicv@gmail.com">
+              <span class="cc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <span class="cc-body"><span class="cc-label">ایمیل</span><span class="cc-value" dir="ltr">mahdimohammadicv@gmail.com</span></span>
             </a>
-            <a href="https://linkedin.com/in/mahdi-mohammadi" aria-label="لینکدین" title="لینکدین">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            <a class="contact-card reveal" href="https://wa.me/+989220801775" target="_blank" rel="noopener">
+              <span class="cc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.9 3.91A10 10 0 1 0 20 6l-1.59-.52"/><path d="M5 13c0-2.5 2-4.5 4-4.5.5 0 .9.4 1 .9l.3 1.5c.05.3-.05.6-.3.8l-.9.8a.5.5 0 0 0-.1.6c.5 1 1.4 1.9 2.4 2.4a.5.5 0 0 0 .6-.1l.8-.9c.2-.2.5-.35.8-.3l1.5.3c.5.1.9.5.9 1 0 2-2 4-4.5 4A9.5 9.5 0 0 1 5 13Z"/></svg>
+              </span>
+              <span class="cc-body"><span class="cc-label">واتس‌اپ</span><span class="cc-value" dir="ltr">+98 922 080 1775</span></span>
             </a>
-            <a href="https://github.com/mahdimohammadi2004" aria-label="گیت‌هاب" title="گیت‌هاب">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            <a class="contact-card reveal" href="https://linkedin.com/in/mahdi-mohammadi" target="_blank" rel="noopener">
+              <span class="cc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </span>
+              <span class="cc-body"><span class="cc-label">لینکدین</span><span class="cc-value" dir="ltr">mahdi-mohammadi</span></span>
+            </a>
+            <a class="contact-card reveal" href="https://github.com/mahdimohammadi2004" target="_blank" rel="noopener">
+              <span class="cc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </span>
+              <span class="cc-body"><span class="cc-label">گیت‌هاب</span><span class="cc-value" dir="ltr">mahdimohammadi2004</span></span>
             </a>
           </div>
         </div>
       </section>
+
+      <footer class="site-footer">
+        <p>&copy; ۱۴۰۴ — مهدی محمدی. تمامی حقوق محفوظ است.</p>
+      </footer>
     </main>
 
-    <footer>
-      <div class="container">
-        <p>
-          &copy; ۱۴۰۴ تیم دولوپرز. همه حقوق محفوظ است. | طراحی‌شده با خلاقیت و
-          کد!
-        </p>
-      </div>
-    </footer>
-
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-      crossorigin="anonymous"
-    ></script>
     <script src="js/script.js"></script>
   </body>
 </html>
